@@ -14,7 +14,7 @@ repos:
       - id: destroyed-symlinks
       - id: check-executables-have-shebangs
   - repo: https://github.com/AleksaC/hadolint-py
-    rev: v2.15.1
+    rev: v2.16.1
     hooks:
       - id: hadolint
         args:
@@ -31,7 +31,7 @@ repos:
     hooks:
       - id: shellcheck
   - repo: https://github.com/maxwinterstein/shfmt-py
-    rev: v4.2.0
+    rev: v4.3.0
     hooks:
       - id: shfmt
         args:
@@ -41,7 +41,7 @@ repos:
           - "4"
           - "--space-redirects"
   - repo: https://github.com/sirosen/check-jsonschema
-    rev: 0.39.0
+    rev: 0.40.0
     hooks:
       - id: check-github-workflows
       - id: check-github-actions
